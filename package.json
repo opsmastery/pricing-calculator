@@ -14,10 +14,10 @@
     "serve": "npm run build && npx --yes http-server site -p 8080 -c-1"
   },
   "devDependencies": {
-    "esbuild": "^0.24.0",
+    "esbuild": "^0.28.2",
     "js-yaml": "^4.1.0",
     "@types/js-yaml": "^4.0.9",
     "typescript": "^5.6.0",
-    "vitest": "^2.1.0"
+    "vitest": "^5.1.2"
   }
 }
