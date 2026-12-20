@@ -40,3 +40,5 @@
 .calc-note, .calc-msg { font-size: .85rem; color: var(--c-muted); margin: .5rem 0 0; }
 .calc-unpriced ul, .calc-assume ul { font-size: .88rem; padding-left: 1.2rem; }
 @media (max-width: 640px) { .calc-name { flex-basis: 120px; } .calc-conf { display: none; } .calc-form { max-width: none; } }
+[data-theme="light"] #calc { --c-ok: #2e7d32; --c-warn: #b45309; }
+@media (prefers-color-scheme: light) { [data-theme="auto"] #calc { --c-ok: #2e7d32; --c-warn: #b45309; } }

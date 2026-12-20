@@ -98,7 +98,7 @@ export function mount(root: HTMLElement, vendors: Vendor[], pricesAsOf: string) 
   paste.append(ta, apply, pasteMsg);
   form.append(paste);
 
-  const results = el("section", { class: "calc-results", "aria-live": "polite", "aria-label": "Results" });
+  const results = el("div", { class: "calc-results", role: "region", "aria-live": "polite", "aria-label": "Results" });
   root.replaceChildren(el("div", { class: "calc-grid" }, form, results));
 
   function markPreset() {
