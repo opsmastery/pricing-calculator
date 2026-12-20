@@ -1,0 +1,22 @@
+id: sumo
+name: "Sumo Logic"
+type: "Logs-first"
+status: priced
+confidence: third-party
+checked: 2026-12-19
+source: "https://www.sumologic.com/pricing/cloud-flex-credit"
+notes:
+  - "Credit prices come from a third-party price sheet."
+lines:
+  - label: "Log ingest, continuous tier (25 credits at $0.15)"
+    meter: log_gb_ingest
+    quantity: "log_gb"
+    unit_price: 3.75
+  - label: "Trace ingest (35 credits)"
+    meter: trace_gb_ingest
+    quantity: "trace_gb"
+    unit_price: 5.25
+  - label: "Metrics, per 1,000 data points a minute per day"
+    meter: other
+    quantity: "dpm / 1000 * 30"
+    unit_price: 1.5

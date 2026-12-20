@@ -1,0 +1,15 @@
+id: cubeapm
+name: "CubeAPM"
+type: "Full-stack"
+status: priced
+confidence: third-party
+checked: 2026-12-19
+source: "https://cubeapm.com/pricing/"
+minimum_monthly: 1000
+notes:
+  - "Monthly minimum of $1,000."
+lines:
+  - label: "All data, per GB"
+    meter: gb_ingest_any_signal
+    quantity: "total_gb"
+    unit_price: 0.2

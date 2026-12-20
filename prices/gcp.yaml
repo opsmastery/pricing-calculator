@@ -1,0 +1,20 @@
+id: gcp
+name: "Google Cloud Observability"
+type: "Cloud provider"
+status: priced
+confidence: verified
+checked: 2026-12-19
+source: "https://cloud.google.com/stackdriver/pricing"
+lines:
+  - label: "Logs beyond 50 GiB free, per GiB"
+    meter: log_gb_ingest
+    quantity: "max(log_gb - 50, 0)"
+    unit_price: 0.5
+  - label: "Managed Prometheus samples, per million"
+    meter: metric_datapoints_1M
+    quantity: "datapoints_m"
+    unit_price: 0.06
+  - label: "Trace spans, per million"
+    meter: spans_1M
+    quantity: "spans_m"
+    unit_price: 0.2

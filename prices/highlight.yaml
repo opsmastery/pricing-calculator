@@ -1,0 +1,19 @@
+id: highlight
+name: "Highlight.io (LaunchDarkly)"
+type: "OTel-native"
+status: priced
+confidence: verified
+checked: 2026-12-19
+source: "https://launchdarkly.com/pricing/"
+lower_bound: true
+notes:
+  - "Has no metrics price."
+lines:
+  - label: "Spans, per million"
+    meter: spans_1M
+    quantity: "spans_m"
+    unit_price: 1.25
+  - label: "Log lines, per million"
+    meter: log_events_1M
+    quantity: "log_events_m"
+    unit_price: 1.25

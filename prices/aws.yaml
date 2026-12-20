@@ -1,0 +1,29 @@
+id: aws
+name: "AWS CloudWatch + X-Ray"
+type: "Cloud provider"
+status: priced
+confidence: verified
+checked: 2026-12-19
+source: "https://aws.amazon.com/cloudwatch/pricing/"
+notes:
+  - "US East (N. Virginia). Basic host metrics are free."
+lines:
+  - label: "Custom metrics (first 10K at $0.30, next 240K at $0.10)"
+    meter: metric_series
+    quantity: "custom_series"
+    tiers:
+      - { up_to: 10000, unit_price: 0.3 }
+      - { up_to: 250000, unit_price: 0.1 }
+      - { up_to: null, unit_price: 0.05 }
+  - label: "Log ingest after 5 GB free"
+    meter: log_gb_ingest
+    quantity: "max(log_gb - 5, 0)"
+    unit_price: 0.5
+  - label: "Log storage"
+    meter: log_gb_retain_month
+    quantity: "log_gb"
+    unit_price: 0.03
+  - label: "X-Ray traces after 100K free, per million"
+    meter: other
+    quantity: "max(traces_m - 0.1, 0)"
+    unit_price: 5

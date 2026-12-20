@@ -1,0 +1,15 @@
+id: openobserve
+name: "OpenObserve"
+type: "Logs-first"
+status: priced
+confidence: verified
+checked: 2026-12-19
+source: "https://openobserve.ai/pricing/"
+lower_bound: true
+notes:
+  - "Queries ($0.01 per GB scanned) are not priced here."
+lines:
+  - label: "All data, per GB ingested"
+    meter: gb_ingest_any_signal
+    quantity: "total_gb"
+    unit_price: 0.5

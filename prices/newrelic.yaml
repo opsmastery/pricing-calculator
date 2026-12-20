@@ -1,0 +1,20 @@
+id: newrelic
+name: "New Relic"
+type: "Full-stack"
+status: priced
+confidence: verified
+checked: 2026-12-19
+source: "https://newrelic.com/pricing"
+lines:
+  - label: "Data ingest beyond 100 GB free, per GB"
+    meter: gb_ingest_any_signal
+    quantity: "max(total_gb - 100, 0)"
+    unit_price: 0.4
+  - label: "Full platform users (Pro)"
+    meter: user_month
+    quantity: "users_full"
+    unit_price: 349
+  - label: "Core users"
+    meter: user_month
+    quantity: "users_basic"
+    unit_price: 49

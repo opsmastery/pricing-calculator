@@ -1,0 +1,7 @@
+node_modules/
+dist/
+site/calc.js
+site/prices.json
+.DS_Store
+CLAUDE.md
+.claude/

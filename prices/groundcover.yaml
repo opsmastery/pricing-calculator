@@ -1,0 +1,15 @@
+id: groundcover
+name: "groundcover"
+type: "eBPF / Kubernetes"
+status: priced
+confidence: verified
+checked: 2026-12-19
+source: "https://www.groundcover.com/pricing"
+lower_bound: true
+notes:
+  - "Runs in your cloud (BYOC). Your own storage and compute are extra."
+lines:
+  - label: "Pro, per host"
+    meter: host_month
+    quantity: "hosts"
+    unit_price: 30

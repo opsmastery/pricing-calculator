@@ -1,0 +1,23 @@
+{
+  "name": "@opsmastery/pricing-calculator",
+  "version": "0.1.0",
+  "description": "Compare observability platform list prices for one workload. Runs in the browser, sends nothing.",
+  "license": "Apache-2.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "data": "node scripts/build-data.mjs",
+    "build": "npm run data && esbuild src/app.ts --bundle --minify --format=iife --target=es2020 --outfile=dist/calc.js && cp dist/prices.json dist/calc.js site/",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "stale": "node scripts/check-stale.mjs",
+    "serve": "npm run build && npx --yes http-server site -p 8080 -c-1"
+  },
+  "devDependencies": {
+    "esbuild": "^0.24.0",
+    "js-yaml": "^4.1.0",
+    "@types/js-yaml": "^4.0.9",
+    "typescript": "^5.6.0",
+    "vitest": "^2.1.0"
+  }
+}

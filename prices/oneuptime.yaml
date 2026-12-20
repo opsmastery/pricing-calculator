@@ -1,0 +1,12 @@
+id: oneuptime
+name: "OneUptime"
+type: "OTel-native"
+status: priced
+confidence: verified
+checked: 2026-12-19
+source: "https://oneuptime.com/pricing"
+lines:
+  - label: "All data, per GB, 15-day retention"
+    meter: gb_ingest_any_signal
+    quantity: "total_gb"
+    unit_price: 0.1

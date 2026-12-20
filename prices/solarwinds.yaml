@@ -1,0 +1,20 @@
+id: solarwinds
+name: "SolarWinds Observability"
+type: "ITOM"
+status: priced
+confidence: verified
+checked: 2026-12-19
+source: "https://www.solarwinds.com/solarwinds-observability/pricing"
+lines:
+  - label: "Network and infrastructure, per node"
+    meter: node_month
+    quantity: "hosts"
+    unit_price: 15.75
+  - label: "Application observability, per service (one per APM host)"
+    meter: other
+    quantity: "apm_hosts"
+    unit_price: 27.5
+  - label: "Log observability, per GB"
+    meter: log_gb_ingest
+    quantity: "log_gb"
+    unit_price: 5

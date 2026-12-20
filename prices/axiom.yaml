@@ -1,0 +1,19 @@
+id: axiom
+name: "Axiom"
+type: "Logs-first"
+status: priced
+confidence: verified
+checked: 2026-12-19
+source: "https://axiom.co/pricing"
+lower_bound: true
+notes:
+  - "Query compute ($0.20 per GB-hour) is not priced here."
+lines:
+  - label: "Data loaded, per GB"
+    meter: gb_ingest_any_signal
+    quantity: "total_gb"
+    unit_price: 0.12
+  - label: "Storage, per GB-month"
+    meter: log_gb_retain_month
+    quantity: "total_gb"
+    unit_price: 0.03

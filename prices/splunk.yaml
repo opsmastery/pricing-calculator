@@ -1,0 +1,15 @@
+id: splunk
+name: "Splunk Observability Cloud"
+type: "Full-stack"
+status: priced
+confidence: verified
+checked: 2026-12-19
+source: "https://www.splunk.com/en_us/products/pricing/observability.html"
+notes:
+  - "Logs are sold only inside host bundles: 0.5 GB a day per host and 600 custom metrics per host are included."
+  - "Usage above the bundle allowances is not priced here."
+lines:
+  - label: "Essentials bundle, per host (minimum 30)"
+    meter: host_month
+    quantity: "max(hosts, 30)"
+    unit_price: 95

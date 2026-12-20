@@ -1,0 +1,23 @@
+id: dash0
+name: "Dash0"
+type: "OTel-native"
+status: priced
+confidence: verified
+checked: 2026-12-19
+source: "https://www.dash0.com/pricing"
+lower_bound: true
+notes:
+  - "Storage meters are not priced here."
+lines:
+  - label: "Log records, per million"
+    meter: log_events_1M
+    quantity: "log_events_m"
+    unit_price: 0.06
+  - label: "Spans, per million"
+    meter: spans_1M
+    quantity: "spans_m"
+    unit_price: 0.06
+  - label: "Metric data points, per million"
+    meter: metric_datapoints_1M
+    quantity: "datapoints_m"
+    unit_price: 0.02

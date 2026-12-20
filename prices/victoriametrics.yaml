@@ -1,0 +1,7 @@
+id: victoriametrics
+name: "VictoriaMetrics"
+type: "Metrics-first"
+status: not-priced
+checked: 2026-12-19
+source: "https://victoriametrics.com/products/cloud/"
+reason: "Cloud starts at $200 a month plus storage. Capacity tiers are not mapped to volume yet."

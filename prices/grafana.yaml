@@ -1,0 +1,32 @@
+id: grafana
+name: "Grafana Cloud"
+type: "Full-stack"
+status: priced
+confidence: verified
+checked: 2026-12-19
+source: "https://grafana.com/pricing/"
+lines:
+  - label: "Platform fee"
+    meter: platform_fee_month
+    quantity: "1"
+    unit_price: 19
+  - label: "Active series beyond 10K free (500 host series per host), per 1K"
+    meter: metric_series_1k
+    quantity: "max(custom_series + hosts * 500 - 10000, 0) / 1000"
+    unit_price: 6.5
+  - label: "Logs beyond 50 GB free, per GB"
+    meter: log_gb_ingest
+    quantity: "max(log_gb - 50, 0)"
+    unit_price: 0.45
+  - label: "Traces beyond 50 GB free, per GB"
+    meter: trace_gb_ingest
+    quantity: "max(trace_gb - 50, 0)"
+    unit_price: 0.45
+  - label: "Application Observability, per host"
+    meter: apm_host_month
+    quantity: "apm_hosts"
+    unit_price: 18
+  - label: "Users beyond 3 free"
+    meter: user_month
+    quantity: "max(users - 3, 0)"
+    unit_price: 8

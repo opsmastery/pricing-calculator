@@ -1,0 +1,30 @@
+id: datadog
+name: "Datadog"
+type: "Full-stack"
+status: priced
+confidence: verified
+checked: 2026-12-19
+source: "https://www.datadoghq.com/pricing/list/"
+notes:
+  - "Annual billing. Spans fit inside the APM allowance of 150 GB per host."
+lines:
+  - label: "Infrastructure Pro, per host"
+    meter: host_month
+    quantity: "hosts"
+    unit_price: 15
+  - label: "APM Pro, per host"
+    meter: apm_host_month
+    quantity: "apm_hosts"
+    unit_price: 35
+  - label: "Custom metrics beyond 100 per host, per 100"
+    meter: custom_metrics_100
+    quantity: "max(custom_series - hosts * 100, 0) / 100"
+    unit_price: 5
+  - label: "Log ingest, per GB"
+    meter: log_gb_ingest
+    quantity: "log_gb"
+    unit_price: 0.1
+  - label: "Log indexing, 15-day retention, per million events"
+    meter: log_events_1M
+    quantity: "log_events_m"
+    unit_price: 1.7

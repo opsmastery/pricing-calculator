@@ -1,0 +1,7 @@
+id: clickhouse
+name: "ClickHouse (ClickStack)"
+type: "Logs-first"
+status: not-priced
+checked: 2026-12-19
+source: "https://clickhouse.com/pricing"
+reason: "Billed by compute hours and storage, not by data volume."

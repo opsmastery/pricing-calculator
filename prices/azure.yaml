@@ -1,0 +1,22 @@
+id: azure
+name: "Microsoft Azure Monitor"
+type: "Cloud provider"
+status: priced
+confidence: third-party
+checked: 2026-12-19
+source: "https://azure.microsoft.com/en-us/pricing/details/monitor/"
+notes:
+  - "Pay-as-you-go. Commitment tiers lower it."
+lines:
+  - label: "Analytics logs after 5 GB free, per GB"
+    meter: log_gb_ingest
+    quantity: "max(log_gb - 5, 0)"
+    unit_price: 2.3
+  - label: "Application Insights traces, per GB"
+    meter: trace_gb_ingest
+    quantity: "trace_gb"
+    unit_price: 2.3
+  - label: "Managed Prometheus samples, per 10M"
+    meter: metric_datapoints_1M
+    quantity: "datapoints_m / 10"
+    unit_price: 0.16

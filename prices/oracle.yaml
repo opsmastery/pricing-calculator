@@ -1,0 +1,7 @@
+id: oracle
+name: "Oracle Cloud Observability"
+type: "Cloud provider"
+status: not-priced
+checked: 2026-12-19
+source: "https://www.oracle.com/manageability/pricing/"
+reason: "Only log storage is public enough to check."

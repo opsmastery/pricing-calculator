@@ -1,0 +1,7 @@
+id: guance
+name: "Guance Cloud (TrueWatch)"
+type: "Full-stack"
+status: not-priced
+checked: 2026-12-19
+source: "https://www.guance.com/en/billing"
+reason: "Published in CNY per day. Amounts are not captured yet."

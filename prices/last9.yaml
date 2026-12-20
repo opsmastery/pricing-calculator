@@ -1,0 +1,16 @@
+id: last9
+name: "Last9"
+type: "OTel-native"
+status: priced
+confidence: third-party
+checked: 2026-12-19
+source: "https://last9.io/pricing/"
+lines:
+  - label: "Pro plan, 1B events included"
+    meter: plan_flat_month
+    quantity: "1"
+    unit_price: 1150
+  - label: "Events beyond 1B, per billion"
+    meter: other
+    quantity: "max((log_events_m + spans_m + datapoints_m) / 1000 - 1, 0)"
+    unit_price: 150

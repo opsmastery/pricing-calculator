@@ -1,0 +1,20 @@
+id: elastic
+name: "Elastic Serverless (Complete)"
+type: "Full-stack"
+status: priced
+confidence: verified
+checked: 2026-12-19
+source: "https://www.elastic.co/pricing/serverless-observability"
+lines:
+  - label: "Logs and traces ingested, per GB"
+    meter: log_gb_ingest
+    quantity: "log_gb + trace_gb"
+    unit_price: 0.09
+  - label: "Logs and traces retained, per GB-month"
+    meter: log_gb_retain_month
+    quantity: "log_gb + trace_gb"
+    unit_price: 0.019
+  - label: "Metrics ingested, per GB"
+    meter: other
+    quantity: "metrics_gb"
+    unit_price: 0.028

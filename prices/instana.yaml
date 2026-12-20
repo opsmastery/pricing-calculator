@@ -1,0 +1,18 @@
+id: instana
+name: "IBM Instana"
+type: "Full-stack"
+status: priced
+confidence: verified
+checked: 2026-12-19
+source: "https://www.ibm.com/products/instana/pricing"
+notes:
+  - "Unlimited users. Traces are included."
+lines:
+  - label: "Observability Essentials, per host"
+    meter: host_month
+    quantity: "hosts"
+    unit_price: 23.1
+  - label: "Logs, per GB"
+    meter: log_gb_ingest
+    quantity: "log_gb"
+    unit_price: 0.351

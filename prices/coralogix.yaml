@@ -1,0 +1,20 @@
+id: coralogix
+name: "Coralogix"
+type: "Logs-first"
+status: priced
+confidence: verified
+checked: 2026-12-19
+source: "https://coralogix.com/pricing/"
+lines:
+  - label: "Logs, per GB (blended list rate)"
+    meter: log_gb_ingest
+    quantity: "log_gb"
+    unit_price: 0.42
+  - label: "Traces, per GB"
+    meter: trace_gb_ingest
+    quantity: "trace_gb"
+    unit_price: 0.16
+  - label: "Metrics, per GB (750 active series per GB)"
+    meter: other
+    quantity: "custom_series / 750"
+    unit_price: 0.06

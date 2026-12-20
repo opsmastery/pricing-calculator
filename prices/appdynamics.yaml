@@ -1,0 +1,19 @@
+id: appdynamics
+name: "Splunk AppDynamics"
+type: "Full-stack"
+status: priced
+confidence: verified
+checked: 2026-12-19
+source: "https://www.splunk.com/en_us/products/pricing/observability.html"
+lower_bound: true
+notes:
+  - "Logs are sold through Splunk and are not priced here."
+lines:
+  - label: "Enterprise APM, per host"
+    meter: apm_host_month
+    quantity: "apm_hosts"
+    unit_price: 50
+  - label: "Infrastructure, per vCPU (4 per host)"
+    meter: other
+    quantity: "infra_hosts * 4"
+    unit_price: 6

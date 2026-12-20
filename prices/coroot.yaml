@@ -1,0 +1,15 @@
+id: coroot
+name: "Coroot"
+type: "eBPF / Kubernetes"
+status: priced
+confidence: verified
+checked: 2026-12-19
+source: "https://coroot.com/pricing/"
+lower_bound: true
+notes:
+  - "Self-hosted. Your own infrastructure is extra."
+lines:
+  - label: "Per monitored CPU core (8 per host)"
+    meter: other
+    quantity: "hosts * 8"
+    unit_price: 1

@@ -1,0 +1,16 @@
+id: honeycomb
+name: "Honeycomb"
+type: "OTel-native"
+status: priced
+confidence: verified
+checked: 2026-12-19
+source: "https://www.honeycomb.io/pricing"
+lower_bound: true
+notes:
+  - "Above 750M events a month Pro does not apply and an Enterprise quote is needed."
+  - "Metrics are not priced here."
+lines:
+  - label: "Events (spans and log lines), per million, Pro rate"
+    meter: spans_1M
+    quantity: "spans_m + log_events_m"
+    unit_price: 3

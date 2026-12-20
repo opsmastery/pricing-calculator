@@ -1,0 +1,20 @@
+id: kloudmate
+name: "KloudMate"
+type: "OTel-native"
+status: priced
+confidence: verified
+checked: 2026-12-19
+source: "https://kloudmate.com/pricing"
+lines:
+  - label: "Logs, per GB"
+    meter: log_gb_ingest
+    quantity: "log_gb"
+    unit_price: 0.3
+  - label: "Traces, per GB"
+    meter: trace_gb_ingest
+    quantity: "trace_gb"
+    unit_price: 0.3
+  - label: "Metric samples, per million"
+    meter: metric_datapoints_1M
+    quantity: "datapoints_m"
+    unit_price: 0.3

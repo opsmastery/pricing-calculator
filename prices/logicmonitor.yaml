@@ -1,0 +1,15 @@
+id: logicmonitor
+name: "LogicMonitor"
+type: "ITOM"
+status: priced
+confidence: verified
+checked: 2026-12-19
+source: "https://www.logicmonitor.com/pricing"
+lower_bound: true
+notes:
+  - "LM Logs and traces are priced separately and not public."
+lines:
+  - label: "Essentials, per Hybrid Unit (one per host)"
+    meter: host_month
+    quantity: "hosts"
+    unit_price: 19

@@ -1,0 +1,26 @@
+id: sematext
+name: "Sematext"
+type: "Logs-first"
+status: priced
+confidence: verified
+checked: 2026-12-19
+source: "https://sematext.com/pricing/"
+notes:
+  - "Assumes every GB received is stored on the Standard plan."
+lines:
+  - label: "Infrastructure Standard, per host"
+    meter: host_month
+    quantity: "hosts"
+    unit_price: 3.6
+  - label: "Logs received, per GB"
+    meter: log_gb_ingest
+    quantity: "log_gb"
+    unit_price: 0.1
+  - label: "Logs stored, Standard, per GB"
+    meter: log_gb_retain_month
+    quantity: "log_gb"
+    unit_price: 1.57
+  - label: "Spans, Tracing Standard, per million"
+    meter: spans_1M
+    quantity: "spans_m"
+    unit_price: 0.45

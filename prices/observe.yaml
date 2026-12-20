@@ -1,0 +1,22 @@
+id: observe
+name: "Observe (Snowflake)"
+type: "Logs-first"
+status: priced
+confidence: third-party
+checked: 2026-12-19
+source: "https://www.snowflake.com/en/product/observe/pricing/"
+notes:
+  - "Sold as a committed-volume subscription."
+lines:
+  - label: "Logs, per GiB, 30-day retention"
+    meter: log_gb_ingest
+    quantity: "log_gb"
+    unit_price: 0.49
+  - label: "Traces, per GiB"
+    meter: trace_gb_ingest
+    quantity: "trace_gb"
+    unit_price: 0.59
+  - label: "Metric data points, per million"
+    meter: metric_datapoints_1M
+    quantity: "datapoints_m"
+    unit_price: 0.008

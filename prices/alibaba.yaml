@@ -1,0 +1,7 @@
+id: alibaba
+name: "Alibaba Cloud (ARMS / SLS)"
+type: "Cloud provider"
+status: not-priced
+checked: 2026-12-19
+source: "https://www.alibabacloud.com/product/log-service/pricing"
+reason: "Logs are priced ($0.061 per GB). ARMS metrics and traces are not checked yet."

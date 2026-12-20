@@ -1,0 +1,7 @@
+id: chronosphere
+name: "Chronosphere (Palo Alto Networks)"
+type: "Metrics-first"
+status: not-priced
+checked: 2026-12-19
+source: "https://chronosphere.io"
+reason: "Annual contract on persisted data. The only public figure is a reported $180,000-a-year marketplace contract."

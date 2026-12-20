@@ -1,0 +1,16 @@
+id: metoro
+name: "Metoro"
+type: "eBPF / Kubernetes"
+status: priced
+confidence: verified
+checked: 2026-12-19
+source: "https://metoro.io/pricing"
+lines:
+  - label: "Scale, per node (100 GB per node included)"
+    meter: node_month
+    quantity: "hosts"
+    unit_price: 20
+  - label: "Data beyond the included 100 GB per node"
+    meter: gb_ingest_any_signal
+    quantity: "max(total_gb - hosts * 100, 0)"
+    unit_price: 0.2

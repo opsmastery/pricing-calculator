@@ -1,0 +1,42 @@
+/* Calculator styles. Uses the OpsMastery Labs variables from /assets/style.css when present. */
+#calc { --c-panel: var(--panel, #131d33); --c-panel-2: var(--panel-2, #1a2642); --c-border: var(--border, #26324f);
+  --c-text: var(--text, #c9d2e3); --c-muted: var(--muted, #8d98b0); --c-head: var(--heading, #fff);
+  --c-accent: var(--cyan, #2dd4ff); --c-bar: var(--indigo, #6e74e6); --c-ok: var(--green, #73bf69); --c-warn: var(--orange, #ff9830); color: var(--c-text); }
+#calc h2 { font-size: 1.15rem; margin: 0 0 .75rem; color: var(--c-head); }
+#calc h3 { font-size: 1.05rem; margin: 0 0 .75rem; color: var(--c-head); }
+.calc-grid { display: flex; flex-wrap: wrap; gap: 28px; align-items: flex-start; }
+.calc-form { flex: 1 1 300px; max-width: 380px; background: var(--c-panel); border: 1px solid var(--c-border); border-radius: 12px; padding: 22px; display: flex; flex-direction: column; gap: 14px; }
+.calc-results { flex: 999 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 18px; }
+.calc-presets { display: flex; gap: 8px; }
+.calc-presets button { flex: 1; min-height: 44px; border-radius: 8px; border: 1px solid var(--c-border); background: transparent; color: var(--c-text); font: inherit; cursor: pointer; }
+.calc-presets button[aria-pressed="true"] { border-color: var(--c-accent); background: var(--c-panel-2); color: var(--c-head); }
+.calc-field { display: flex; flex-direction: column; gap: 5px; }
+.calc-field label { font-size: .85rem; color: var(--c-muted); }
+.calc-field small { font-size: .78rem; color: var(--c-muted); }
+.calc-field input, .calc-paste textarea { width: 100%; box-sizing: border-box; min-height: 44px; background: var(--bg-2, #0f1830); border: 1px solid var(--c-border); border-radius: 8px; color: var(--c-head); font: inherit; padding: 0 12px; }
+.calc-paste textarea { padding: 10px 12px; font-family: ui-monospace, Menlo, monospace; font-size: .85rem; }
+.calc-paste summary, .calc-unpriced summary, .calc-assume summary { cursor: pointer; color: var(--c-accent); min-height: 32px; }
+.calc-stats { display: flex; flex-wrap: wrap; gap: 14px; }
+.calc-stat { flex: 1 1 160px; background: var(--c-panel); border: 1px solid var(--c-border); border-radius: 12px; padding: 14px 18px; display: flex; flex-direction: column; gap: 2px; }
+.calc-stat span { font-size: .82rem; color: var(--c-muted); }
+.calc-stat strong { font-size: 1.6rem; color: var(--c-head); }
+.calc-panel, .calc-detail { background: var(--c-panel); border: 1px solid var(--c-border); border-radius: 12px; padding: 18px 22px; }
+.calc-bars { list-style: none; margin: 0; padding: 0; }
+.calc-bars button { width: 100%; display: flex; align-items: center; gap: 12px; min-height: 40px; padding: 2px 8px; border: 0; border-radius: 8px; background: transparent; color: inherit; font: inherit; cursor: pointer; text-align: left; }
+.calc-bars button[aria-pressed="true"] { background: var(--c-panel-2); }
+.calc-bars button[aria-pressed="true"] .calc-bar span { background: var(--c-accent); }
+.calc-name { flex: 0 0 210px; color: var(--c-head); font-size: .9rem; }
+.calc-bar { flex: 1; height: 12px; background: var(--bg-2, #0f1830); border-radius: 4px; overflow: hidden; }
+.calc-bar span { display: block; height: 100%; background: var(--c-bar); border-radius: 4px; }
+.calc-usd { flex: 0 0 96px; text-align: right; color: var(--c-head); font-variant-numeric: tabular-nums; font-size: .9rem; }
+.calc-conf { flex: 0 0 82px; font-size: .75rem; }
+.calc-conf.verified { color: var(--c-ok); } .calc-conf.third-party { color: var(--c-warn); }
+.calc-detail table { width: 100%; border-collapse: collapse; font-size: .9rem; }
+.calc-detail th, .calc-detail td { padding: 8px 10px; border-bottom: 1px solid var(--c-border); text-align: left; }
+.calc-detail th { color: var(--c-muted); font-weight: 500; }
+.calc-detail tfoot th, .calc-detail tfoot td { color: var(--c-head); font-weight: 700; border-bottom: 0; }
+.calc-detail .num { text-align: right; font-variant-numeric: tabular-nums; }
+.calc-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+.calc-note, .calc-msg { font-size: .85rem; color: var(--c-muted); margin: .5rem 0 0; }
+.calc-unpriced ul, .calc-assume ul { font-size: .88rem; padding-left: 1.2rem; }
+@media (max-width: 640px) { .calc-name { flex-basis: 120px; } .calc-conf { display: none; } .calc-form { max-width: none; } }

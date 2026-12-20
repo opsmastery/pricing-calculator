@@ -1,0 +1,7 @@
+id: greptime
+name: "Greptime"
+type: "Metrics-first"
+status: not-priced
+checked: 2026-12-19
+source: "https://greptime.com/pricing"
+reason: "Managed service starts at $290 a month. Tiers are not mapped to volume yet."

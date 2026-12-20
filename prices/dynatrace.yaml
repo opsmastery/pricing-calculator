@@ -1,0 +1,31 @@
+id: dynatrace
+name: "Dynatrace"
+type: "Full-stack"
+status: priced
+confidence: verified
+checked: 2026-12-19
+source: "https://www.dynatrace.com/pricing/"
+notes:
+  - "DPS rate card under an annual commit. Most customers pay negotiated rates."
+  - "Traces fit inside the Full-Stack allowance."
+lines:
+  - label: "Full-Stack monitoring, per GiB-hour"
+    meter: memory_gib_hour
+    quantity: "apm_hosts * apm_memory_gib * 730"
+    unit_price: 0.01
+  - label: "Infrastructure monitoring, per host-hour"
+    meter: host_month
+    quantity: "infra_hosts * 730"
+    unit_price: 0.04
+  - label: "Log ingest, per GiB"
+    meter: log_gb_ingest
+    quantity: "log_gb"
+    unit_price: 0.2
+  - label: "Log retention, 30 days, per GiB-day"
+    meter: log_gb_retain_month
+    quantity: "log_gb * 30"
+    unit_price: 0.0007
+  - label: "Custom metric data points beyond 3,600 per GiB-hour included, per 100K"
+    meter: metric_datapoints_1M
+    quantity: "max(datapoints_m - apm_hosts * apm_memory_gib * 730 * 3600 / 1000000, 0) * 10"
+    unit_price: 0.15

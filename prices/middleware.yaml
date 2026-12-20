@@ -1,0 +1,12 @@
+id: middleware
+name: "Middleware"
+type: "Full-stack"
+status: priced
+confidence: verified
+checked: 2026-12-19
+source: "https://middleware.io/pricing/"
+lines:
+  - label: "All data, per GB"
+    meter: gb_ingest_any_signal
+    quantity: "total_gb"
+    unit_price: 0.3
