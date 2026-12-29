@@ -28,6 +28,8 @@ npm run serve     # builds, then serves site/ on http://localhost:8080
 npm run stale     # lists price files checked more than 60 days ago
 ```
 
+Checks run on your own machine, not on a GitHub runner. `make ci` (or `scripts/ci.sh`) runs the shell lint, `npm ci`, the type check, the tests, the build and a gitleaks scan. Run `make hooks` once per clone to turn on the pre-push hook that runs it before every push. It needs `shellcheck` and `gitleaks` (`brew install shellcheck gitleaks`).
+
 The page is plain HTML. To put it on a site, copy `site/calc.css`, `dist/calc.js` and `dist/prices.json` next to a page that has `<div id="calc" data-prices="prices.json"></div>` and loads `calc.js`.
 
 ## Price files

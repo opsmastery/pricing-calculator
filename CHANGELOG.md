@@ -11,3 +11,7 @@ All notable changes are listed here. The format follows [Keep a Changelog](https
 - Browser page: presets, line-by-line breakdown, share link, CSV download, and the conversions used.
 - Tests that validate every price file and pin the medium preset to the research figures.
 - Weekly check for price files older than 60 days.
+
+### Changed
+
+- CI runs locally through `scripts/ci.sh` and a pre-push hook, the same way as the other OpsMastery Labs repos. The GitHub Actions `ci.yml` is removed. The weekly stale-price workflow is unchanged.
